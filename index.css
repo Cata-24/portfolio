@@ -634,11 +634,3 @@ h6 {
 .horizontal-track > * { flex: 0 0 auto; } /* cards/flex items */
 .sticky-wrapper { position: sticky; top: 0; height: 100vh; overflow: hidden; }
 .horizontal-section { position: relative; }
-
-footer {
-    height: 6vh;
-    font-size: 1.5vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
